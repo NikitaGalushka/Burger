@@ -1,0 +1,118 @@
+$color-black: #000000
+$color-white: #FFFFFF
+$color-orange: #F6762C
+
+
+@mixin style-btn()
+        padding: 1.5rem 4rem
+        background: $color-orange
+        font-size: 1.6rem
+        left: 120rem
+        top: 3rem
+        border-radius: .5rem
+        text-decoration: none
+        color: $color-white
+    
+
+
+
+
+html
+    font-size: 62.5%    
+    
+
+body
+    font-family: "Roboto", sans-serif
+    padding: 0
+    margin: 0
+    font-size: 1.6rem
+    letter-spacing: .2rem
+    background-color: $color-black
+
+.container
+    background-color: $color-black
+    
+.header
+    position: relative
+    background: url(../JPG/welcome-bg.jpg) center / cover no-repeat scroll
+    height: 110vh
+    &__menu
+        position: absolute
+        width: 1626px
+        height: 1018.99px
+        left: 50%
+        transform: translate(-50%)
+        text-align: center
+    &__logo
+        position: absolute
+        left: 10rem
+        top: 1rem
+        width: 8rem
+    &__box
+        width: 55.5rem
+        height: 26.7rem
+        position: absolute
+        top: 50%
+        left: 14%
+        transform: translate(-14%, -50%)
+        text-align: center
+.title_first
+    color: $color-white
+    &__main
+        position: relative
+        top: 3rem
+        transform: translateY(3rem)
+        font-size: 2rem
+        margin-right: 3rem
+        text-decoration: none
+        color: $color-white
+
+.btn1
+    position: relative
+    @include style-btn
+
+
+.main_text
+    color: $color-white
+    &__toptext
+        position: absolute
+        top: 20px
+        display: block
+        font-family: Roboto
+        font-size: 14px
+        font-weight: 500
+        line-height: 16px
+        letter-spacing: 10%
+        text-align: left
+    &__one
+        display: block
+        font-family: Roboto
+        font-size: 30px
+        font-weight: 500
+        line-height: 67px
+        letter-spacing: 0%
+        text-align: left
+        font-display: flex
+
+    &__second
+        position: relative
+        top: -20px
+        display: block
+        color: #c0c0c0
+        font-size: 18px
+        font-weight: 400
+        line-height: 21px
+        letter-spacing: 0%
+        text-align: left
+        display: block
+        text-transform: regular
+        opacity: 0.7
+
+
+
+.btn_place
+    position: relative
+    top: 44px
+    left: -180px
+    &__btn2
+        @include style-btn
